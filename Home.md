@@ -1,0 +1,3 @@
+# What is this supposed to be? 
+
+## Well, honestly, I don't really know! I want it to be a lot of things. A way to delve into making a cool place to show my music, something I can show to my friends or maybe even an employer down the line. I feel like I don't know a lot even tho I have a job in InfoSec. The vast amount of what you can do is scary, it stops me from doing anything. But hey I know more each day, it's weird but mistakes are a part of life and I think I have been okay making some. 
